@@ -736,10 +736,4 @@ L3  Server frontend-http on port 8080, HTTP/1.
     l3-client: 200 and 403. Attacker: 403.
 ```
 
-## After the files are added
 
-1. Open the repository in a browser and check that every path above is one click from the root. The `olicies/...` nest must be gone.
-2. Confirm `bookinfo.rego` mentions `sa/default` and does not allow an anonymous `GET /productpage`.
-3. Confirm `REPRODUCE.md` tells the reader to stop one profile before starting the other.
-4. Do not add the demo website as a step.
-5. Do not change `results/*.csv`.
